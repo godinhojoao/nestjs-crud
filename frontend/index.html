@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciador de Tarefas</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Gerenciador de Tarefas</h1>
+
+    <h2>Nova tarefa</h2>
+    <form id="task-form">
+      <label>Descrição <input name="descricao" required></label>
+      <label>Início <input name="inicio" type="number" value="1" required></label>
+      <label>Fim <input name="fim" type="number" value="1000" required></label>
+      <button class="azul">Cadastrar tarefa</button>
+    </form>
+
+    <h2>Tarefas cadastradas</h2>
+    <div id="task-list"></div>
+    <button id="refresh-button" class="cinza">Atualizar lista</button>
+
+    <p id="message"></p>
+  </main>
+
+  <dialog id="edit-modal">
+    <h2>Editar tarefa</h2>
+    <form id="edit-form">
+      <label>Descrição <input name="descricao" required></label>
+      <label>Início <input name="inicio" type="number" required></label>
+      <label>Fim <input name="fim" type="number" required></label>
+      <button class="azul">Salvar</button>
+      <button type="button" id="cancel-edit" class="cinza">Cancelar</button>
+    </form>
+  </dialog>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
